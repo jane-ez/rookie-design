@@ -301,6 +301,9 @@ code, pre {
 }
 
 @media screen and (max-width: 850px) and (min-width: 766px)  {
+    .stats{
+        padding: 50px;
+    }
     .stats .grid h3 {
         font-size: 1.6rem;
     }
@@ -324,6 +327,9 @@ code, pre {
 }
 
 @media screen and (max-width: 768px) {
+    .stats{
+        padding-inline: 50px;
+    }
     .grid,
     .showcase .grid,
     .stats .grid,
